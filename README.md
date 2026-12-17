@@ -10,7 +10,7 @@ This project was developed as part of the Machine Learning course at the **Frenc
 
 [![Google Drive](https://img.shields.io/badge/Google%20Drive-Project%20Files-34A853?style=for-the-badge&logo=googledrive&logoColor=white)](https://docs.google.com/document/d/19pY1WLS1NQ7e28RbOps5UuNrgQHdvaGP3SRbA1OClto/edit?usp=sharing)
 [![Presentation](https://img.shields.io/badge/Presentation-View%20Slides-F4B400?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)](https://ufar2020-my.sharepoint.com/:p:/g/personal/i24_baghunts_lina_etud_ufar_am/cQrzMdoampLZSrPkWUOLhVV2EgUDIo6UOw_jRFb7t9OnU7Zkww)
-[![Google Colab](https://img.shields.io/badge/Google%20Colab-Open%20Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)]([https://colab.research.google.com/drive/1mjJKOMLvmOtxKROAT4ZNiz_kS_HUCx1c](https://colab.research.google.com/drive/1pCx0WUarOLV1gI2yWwG6ioQZvjT0BDFK))
+[![Google Colab](https://img.shields.io/badge/Google%20Colab-Open%20Notebook-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)](https://colab.research.google.com/drive/1pCx0WUarOLV1gI2yWwG6ioQZvjT0BDFK)
 [![Lovable](https://img.shields.io/badge/Lovable-Live%20Demo-FF4785?style=for-the-badge&logo=lovable&logoColor=white)](https://pixel-true-replica-builder.lovable.app/)
 
 <br>
