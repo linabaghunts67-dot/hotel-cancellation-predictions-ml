@@ -6,7 +6,7 @@
 
 *Predicting booking cancellations through data-driven insights and advanced machine learning techniques.*
 
-This project was developed as part of the Machine Learning course at the **French University in Armenia (UFAR)**, under the academic supervision of [Dr. Varazdat Avetisyan](https://www.linkedin.com/in/varazdat-avetisyan-phd-66346650/).
+This project was developed as part of the Machine Learning course at the **French University in Armenia (UFAR)**, under the academic supervision of [Dr. Varazdat Avetisyan](https://www.linkedin.com/in/varazdat-avetisyan-phd-66346650/), [Varuzhan Baghdasaryan](https://www.linkedin.com/in/varuzhan-baghdasaryan-74b064147/)
 
 [![Google Drive](https://img.shields.io/badge/Google%20Drive-Project%20Files-34A853?style=for-the-badge&logo=googledrive&logoColor=white)](https://docs.google.com/document/d/19pY1WLS1NQ7e28RbOps5UuNrgQHdvaGP3SRbA1OClto/edit?usp=sharing)
 [![Presentation](https://img.shields.io/badge/Presentation-View%20Slides-F4B400?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white)](https://ufar2020-my.sharepoint.com/:p:/g/personal/i24_baghunts_lina_etud_ufar_am/cQrzMdoampLZSrPkWUOLhVV2EgUDIo6UOw_jRFb7t9OnU7Zkww)
